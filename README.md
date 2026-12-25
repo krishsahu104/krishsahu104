@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello, I am Krish Sahu 👋
 
-<!--
-**krishsahu104/krishsahu104** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science undergraduate (BSc) from India, with a strong interest in cybersecurity and research.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 Pursuing a BSc in Computer Science
+- 🔐 Interested in offensive security and Red Teaming
+- 🐧 Learning Linux system administration
+- 🔬 Aspiring research scientist in Computer Science, AI and Cognitive Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills and Tools
+Java | Python | Linux (Kali) | Docker | Networking | VS Code
+
+## Current Goal
+I am building my practical skills through hands-on labs and projects, and I look forward to learning and collaborating with others.
+
+Thank you for visiting my profile.
